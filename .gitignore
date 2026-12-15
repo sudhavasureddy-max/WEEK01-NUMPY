@@ -1,1 +1,3 @@
-Set-Content .gitignore "venv/`n__pycache__/`n*.pyc"
+venv/
+__pycache__/
+*.pyc
